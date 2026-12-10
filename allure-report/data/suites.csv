@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","19097","'@Web' Browser context playwright test","","2026-11-17","passed","2026-11-17","","UIBasics.spec.js","",""
+"","15340","@Web Playwright special locators","","2026-11-17","failed","2026-11-17","","llc.spec.js","",""
