@@ -18,10 +18,8 @@ data = 42; // valid
 
 function add(a: number, b: number): number {
     return a + b;
-
 }
 add(3,4);
-
 
 // interface User{
 //     name:string;
@@ -46,7 +44,6 @@ let employee:employee =
     name: "Umesh",
     age: 23,
 } as const;
-
 
 // let user:{name:string, age:number, location:string} = 
 // {
