@@ -22,7 +22,6 @@ function add(a: number, b: number): number {
 }
 add(3,4);
 
-// Objects
 
 // interface User{
 //     name:string;
