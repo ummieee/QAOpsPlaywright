@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "test": "playwright test",
     "regression": "npx playwright test",
     "allure": "npx playwright test --grep '@Web' --reporter=line,allure-playwright",
     "webTest": "npx playwright test --grep '@Web'",
