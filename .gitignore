@@ -6,3 +6,13 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+/.playwright-mcp/
+# Allure and Cucumber reports
+/allure-results/
+/allure-report/
+/cucumber-report.html
+
+# Test artifacts and saved browser state
+/screenshot*.png
+/elementScreenshot.png
+/state.json

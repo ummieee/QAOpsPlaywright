@@ -15,7 +15,7 @@ import { trace } from 'node:console';
  */
 const config = ({
   testDir: './tests',
-  testMatch: ['**/*.spec.js'],
+  testMatch: ['**/*.spec.js', '**/*.spec.ts'],
   retries: 2,
   //timeouts will be there 30s by default if need to overwrite then follow below
       timeout:40*1000,//rewriting default global timeout
