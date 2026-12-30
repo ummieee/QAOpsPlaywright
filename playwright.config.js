@@ -22,17 +22,26 @@ const config = ({
       expect:{ //for assertions validations
         timeout:5000,
       },
-      reporter:'html',
+      reporter: [
+        ['html', { outputFolder: 'playwright-report', open: 'never' }],
+        ['junit', { outputFile: 'reports/results.xml' }],
+        ['allure-playwright', { resultsDir: 'allure-results' }],
+      ],
  
   use: {
 // what browser do u want to run?
     browserName:'chromium',/* 'webkit'or 'firefox' */
-    headless :false,
-    screenshot : 'on',
-    trace : 'on',// on, off, retain-on-failure
+        headless: true,
+        screenshot: 'only-on-failure',
+        trace: 'retain-on-failure',
   },
 
   /* Configure projects for major browsers */
+      projects: [
+        { name: 'chromium', use: { browserName: 'chromium' } },
+        { name: 'firefox', use: { browserName: 'firefox' } },
+        { name: 'webkit', use: { browserName: 'webkit' } },
+      ],
 });
 module.exports = config
 

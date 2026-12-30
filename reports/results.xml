@@ -1,0 +1,174 @@
+<testsuites id="" name="" tests="31" failures="0" skipped="31" errors="0" time="9.327788">
+<testsuite name="clientApp.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="new page test" classname="clientApp.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="clientAppPO.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="new page test ZARA COAT 3" classname="clientAppPO.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Client app login using test fixture" classname="clientAppPO.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="clientAppPO.spec.ts" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="new page test ZARA COAT 3" classname="clientAppPO.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Client app login using test fixture" classname="clientAppPO.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="clientAppUsingPWlocators.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="new page test" classname="clientAppUsingPWlocators.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="dialogueFramesEventListners.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="6" failures="0" skipped="6" time="0" errors="0">
+<testcase name="Hidden elements/popus" classname="dialogueFramesEventListners.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="java/javascript alerts popus" classname="dialogueFramesEventListners.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="hover" classname="dialogueFramesEventListners.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="frames" classname="dialogueFramesEventListners.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Screeenshots and visual comparisons" classname="dialogueFramesEventListners.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Visual testing" classname="dialogueFramesEventListners.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="has title" classname="example.spec.js">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="get started link" classname="example.spec.js">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="fixturesDemo.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Custom Fixtures demo" classname="fixturesDemo.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="greenkart\block-checkout-until-terms-accepted.spec.ts" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Core shopping and checkout › Block checkout until terms are accepted" classname="greenkart\block-checkout-until-terms-accepted.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="greenkart\complete-multi-item-purchase.spec.ts" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Core shopping and checkout › Complete a multi-item purchase from catalog through confirmation" classname="greenkart\complete-multi-item-purchase.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="llc.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="@Web Playwright special locators" classname="llc.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Playwright timeouts " classname="llc.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="networkAbort.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="Browser context playwright test1" classname="networkAbort.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Browser context playwright test" classname="networkAbort.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="networkIntercept.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="new page test" classname="networkIntercept.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="networkIntercept2.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Security test requeest interception and mocking" classname="networkIntercept2.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="seed.spec.ts" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Test group › seed" classname="seed.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="UIBasics.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="3" failures="0" skipped="3" time="0" errors="0">
+<testcase name="Browser context playwright test" classname="UIBasics.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="UI COntrols" classname="UIBasics.spec.js">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="WIndow handling" classname="UIBasics.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="upload-download.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Upload Download excel validation" classname="upload-download.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="webAPIPart1.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="@API new page test" classname="webAPIPart1.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="webAPIPart2.spec.js" timestamp="2026-12-30T18:26:05.781Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="new page test" classname="webAPIPart2.spec.js">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="@API API test" classname="webAPIPart2.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

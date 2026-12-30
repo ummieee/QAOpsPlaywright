@@ -16,3 +16,5 @@ node_modules/
 /screenshot*.png
 /elementScreenshot.png
 /state.json
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
