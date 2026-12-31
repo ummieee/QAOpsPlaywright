@@ -49,7 +49,7 @@ pipeline {
     }
 
     stage('Install Dependencies') {
-      steps {
+      steps { 
         powershell 'npm ci'
       }
     }

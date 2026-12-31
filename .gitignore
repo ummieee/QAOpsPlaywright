@@ -1,4 +1,3 @@
-
 # Playwright
 node_modules/
 /test-results/
@@ -7,14 +6,41 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 /.playwright-mcp/
+
 # Allure and Cucumber reports
 /allure-results/
 /allure-report/
 /cucumber-report.html
+reports/
+custom-report/
 
 # Test artifacts and saved browser state
-/screenshot*.png
-/elementScreenshot.png
-/state.json
+screenshots/
+screenshot*.png
+elementScreenshot.png
+state.json
+
 # Playwright CLI output (may contain credentials)
 .playwright-cli/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+coverage/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# TypeScript build artifacts
+*.tsbuildinfo
