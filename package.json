@@ -4,9 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "regression": "npx playwright test",
+    "test": "playwright test",
     "allure": "npx playwright test --grep '@Web' --reporter=line,allure-playwright",
     "webTest": "npx playwright test --grep '@Web'",
+    "fixturesTest": "npx playwright test --grep=Fixtures",
     "fireFoxNewConfig": "npx playwright test --config playwright.config1.js --project=firefox",
     "APITest": "npx playwright test --grep '@API'"
   },
@@ -25,6 +26,7 @@
   },
   "dependencies": {
     "@cucumber/cucumber": "^13.3.0",
+    "@playwright/cli": "^0.1.26",
     "exceljs": "^4.4.0"
   }
 }

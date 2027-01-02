@@ -28,7 +28,7 @@ test(`new page test ${data.product}`, async({page})=>{
     });
 }
 
-customTest.only('Client app login using test fixture', async({page,testDataForOrder})=>{
+customTest('Client app login using test fixture', async({page,testDataForOrder})=>{
      const poManager = new POManager(page);
 
     const loginPage = poManager.getLoginPage();

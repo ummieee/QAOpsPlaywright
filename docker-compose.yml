@@ -1,0 +1,51 @@
+# =============================================================================
+# Docker Compose — Playwright + TypeScript Automation Framework
+# =============================================================================
+# Usage:
+#   docker compose build                          # Build the image
+#   docker compose run --rm playwright-tests      # Run all tests
+#   docker compose run --rm playwright-tests web
+#   docker compose run --rm playwright-tests fixtures
+#   docker compose run --rm playwright-tests api
+#   docker compose run --rm playwright-tests allure
+#   docker compose run --rm playwright-tests firefox
+#   docker compose run --rm playwright-tests test
+#
+# Full Docker instructions:
+#   See README.md
+#
+# Pass extra Playwright args:
+#   docker compose run --rm playwright-tests web --headed --workers 2
+
+# =============================================================================
+
+services:
+  playwright-tests:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: playwright-opencart
+    working_dir: /app
+    environment:
+      CI: "1"
+      PLAYWRIGHT_BROWSERS_PATH: "/ms-playwright"
+    init: true
+    # Chromium can fail with crashes if /dev/shm is too small.
+    shm_size: "1gb"
+    volumes:
+      # Mount source code for development; rebuild only after dependency changes.
+      - .:/app
+      # Keep Linux container dependencies separate from the Windows bind mount.
+      - /app/node_modules
+      # Persist reports and artifacts in the project directories on the host.
+      - ./reports:/app/reports
+      - ./allure-results:/app/allure-results
+      - ./allure-report:/app/allure-report
+      - ./custom-report:/app/custom-report
+      - ./test-results:/app/test-results
+      - ./playwright-report:/app/playwright-report
+      - ./blob-report:/app/blob-report
+    # Default suite; override it with a suite name passed after the service.
+    command: [ "all" ]
+    stdin_open: true
+    tty: true 

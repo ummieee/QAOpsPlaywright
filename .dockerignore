@@ -1,0 +1,54 @@
+# Dependencies
+node_modules
+**/node_modules
+
+#  Environment & secrets
+.env
+.env.example
+!.env.example
+
+#  Test artifacts (bind-mounted at runtime, not part of the image)
+test-results
+reports
+allure-results
+allure-report
+custom-report
+playwright-report
+blob-report
+playwright/
+cucumber-report.html
+coverage/
+screenshots/
+trace/
+
+#  Documentation & prompts (not needed at runtime)
+docs/
+prompts/
+*.md
+LICENSE*
+
+#  CI/CD & platform-specific config
+Jenkinsfile
+env_setup.bat
+
+
+#  Docker build self-exclusion
+Dockerfile
+.dockerignore
+docker-compose*.y*
+
+#  Version control & meta
+.git
+.gitignore
+.gitattributes
+.github
+.claude
+.commandcode
+.idea/
+
+# Playwright / IDE cache & config
+.playwright/
+.playwright-cli/
+.playwright-mcp/
+.vscode/
+playwright/.cache/
