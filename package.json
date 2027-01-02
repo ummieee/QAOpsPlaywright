@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
-    "regression": "npx playwright test",
     "allure": "npx playwright test --grep '@Web' --reporter=line,allure-playwright",
     "webTest": "npx playwright test --grep '@Web'",
+    "fixturesTest": "npx playwright test --grep=Fixtures",
     "fireFoxNewConfig": "npx playwright test --config playwright.config1.js --project=firefox",
     "APITest": "npx playwright test --grep '@API'"
   },

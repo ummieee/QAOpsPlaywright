@@ -4,12 +4,20 @@
 
 ```powershell
 npm test
-npm run regression
 npm run allure
 npm run webTest
+npm run fixturesTest
 npm run fireFoxNewConfig
 npm run APITest
 ```
+
+## Run tests with GitHub Actions
+
+- `.github/workflows/playwright-github.yml` runs the full test suite on GitHub-hosted
+  runners without Azure Playwright.
+- `.github/workflows/playwright.yml` runs with Azure Playwright and is available
+  through manual workflow dispatch. It requires `AZURE_CREDENTIALS` and
+  `PLAYWRIGHT_SERVICE_URL` repository secrets/variables.
 
 ## Run tests with Docker
 
@@ -25,8 +33,8 @@ the Playwright or npm command.
 | Project script | Docker command | What it runs |
 |---|---|---|
 | `npm test` | `docker compose run --rm playwright-tests test` | `npm test -- <arguments>` |
-| `npm run regression` | `docker compose run --rm playwright-tests regression` | `npm run regression -- <arguments>` |
 | `npm run webTest` | `docker compose run --rm playwright-tests web` | `npm run webTest -- <arguments>` |
+| `npm run fixturesTest` | `docker compose run --rm playwright-tests fixtures` | `npm run fixturesTest -- <arguments>` |
 | `npm run APITest` | `docker compose run --rm playwright-tests api` | `npm run APITest -- <arguments>` |
 | `npm run allure` | `docker compose run --rm playwright-tests allure` | `npm run allure -- <arguments>` |
 | `npm run fireFoxNewConfig` | `docker compose run --rm playwright-tests firefox` | `npm run fireFoxNewConfig -- <arguments>` |
@@ -67,8 +75,8 @@ Supported suite names are:
 
 - `all`
 - `test`
-- `regression`
 - `web`
+- `fixtures`
 - `api`
 - `allure`
 - `firefox`

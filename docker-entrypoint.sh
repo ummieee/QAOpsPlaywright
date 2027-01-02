@@ -10,8 +10,8 @@
 # Examples:
 #   docker-entrypoint.sh                  → run all tests
 #   docker-entrypoint.sh all              → run all tests
-#   docker-entrypoint.sh regression       → npm run regression
 #   docker-entrypoint.sh web --headed     → npm run webTest -- --headed
+#   docker-entrypoint.sh fixtures          → npm run fixturesTest
 #   docker-entrypoint.sh api --workers 2  → npm run APITest -- --workers 2
 #   docker-entrypoint.sh allure            → npm run allure
 #   docker-entrypoint.sh firefox           → npm run fireFoxNewConfig
@@ -27,15 +27,15 @@ case "$SUITE" in
     echo "==> Running ALL tests (args: $@)"
     exec npx playwright test "$@"
     ;;
-  regression)
-    shift
-    echo "==> Running regression suite (args: $@)"
-    exec npm run regression -- "$@"
-    ;;
   web)
     shift
     echo "==> Running @Web tests (args: $@)"
     exec npm run webTest -- "$@"
+    ;;
+  fixtures)
+    shift
+    echo "==> Running @Fixtures tests (args: $@)"
+    exec npm run fixturesTest -- "$@"
     ;;
   api)
     shift
@@ -60,12 +60,12 @@ case "$SUITE" in
   *)
     echo "Error: Unknown test suite '$SUITE'"
     echo ""
-    echo "Usage: $0 {all|regression|web|api|allure|firefox|test} [playwright-args...]"
+    echo "Usage: $0 {all|web|fixtures|api|allure|firefox|test} [playwright-args...]"
     echo ""
     echo "Available test suites:"
     echo "  all         Run all tests (default)"
-    echo "  regression  Run npm run regression"
     echo "  web         Run @Web tests"
+    echo "  fixtures    Run @Fixtures tests"
     echo "  api         Run @API tests"
     echo "  allure      Run @Web tests with Allure reporter"
     echo "  firefox     Run playwright.config1.js with Firefox"

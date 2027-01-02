@@ -1,9 +1,13 @@
-name: Playwright Tests
+name: Playwright Tests - GHA with Azure Playwright
 on:
+  # Run the Azure-backed suite when changes are pushed to the main branches.
   push:
     branches: [ main, master ]
+  # Also run the Azure-backed suite for pull requests targeting these branches.
   pull_request:
     branches: [ main, master ]
+  # Allow starting this Azure-backed workflow manually from the Actions tab.
+  workflow_dispatch:
 jobs:
   test:
     timeout-minutes: 60

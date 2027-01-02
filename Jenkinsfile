@@ -21,7 +21,7 @@ pipeline {
   parameters {
     choice(
       name: 'TEST_SUITE',
-      choices: ['test', 'regression', 'webTest', 'APITest', 'allure'],
+      choices: ['test', 'webTest', 'fixturesTest', 'APITest', 'allure', 'fireFoxNewConfig'],
       description: 'Select the npm test script to run'
     )
     choice(

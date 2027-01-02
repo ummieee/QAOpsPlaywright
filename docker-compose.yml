@@ -4,8 +4,8 @@
 # Usage:
 #   docker compose build                          # Build the image
 #   docker compose run --rm playwright-tests      # Run all tests
-#   docker compose run --rm playwright-tests regression
 #   docker compose run --rm playwright-tests web
+#   docker compose run --rm playwright-tests fixtures
 #   docker compose run --rm playwright-tests api
 #   docker compose run --rm playwright-tests allure
 #   docker compose run --rm playwright-tests firefox
